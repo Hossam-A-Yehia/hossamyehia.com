@@ -14,17 +14,18 @@
     "skip": "Skip to content"
   },
   "hero": {
-    "hello": "Hossam Yehia · Frontend Developer in Cairo",
-    "titleA": "I build the screens",
-    "titleHighlight": "8,000+ businesses",
-    "titleB": "work in.",
-    "lead": "React and Next.js developer behind Easy Confirm's entire frontend, plus dashboards, stores and SaaS products for 4+ years.",
+    "hello": "Frontend Developer · React & Next.js · Cairo",
+    "titleA": "Hi, I'm Hossam.",
+    "titleB1": "I build",
+    "titleHighlight": "web apps",
+    "titleB2": "that feel fast and simple.",
+    "lead": "For 4+ years I've built SaaS platforms, dashboards and e-commerce products with React and Next.js, used by thousands of businesses every day.",
     "ctaWork": "View my work",
     "ctaCv": "Download CV",
     "demoNote": "These cards work. Try them.",
     "chat": {
-      "title": "Easy Confirm · Store inbox",
-      "message": "Order #1042 · 3× Cotton tee · 750 EGP. Confirm your order?",
+      "title": "Customer inbox",
+      "message": "Order #1042 · 3 items · 750 EGP. Confirm your order?",
       "confirm": "Confirm",
       "edit": "Edit",
       "editReply": "Edit order",
@@ -32,16 +33,16 @@
       "edited": "Sure, what would you like to change?"
     },
     "order": {
-      "id": "#2381 · Mona A.",
-      "meta": "2 items · Cairo · Cash on delivery",
+      "id": "#1042 · Mona A.",
+      "meta": "3 items · Cairo · Cash on delivery",
       "total": "Total",
-      "amount": "1,240 EGP",
-      "new": "NEW",
+      "amount": "750 EGP",
+      "new": "PENDING",
       "confirmed": "CONFIRMED"
     },
-    "toggle": { "label": "Auto-confirm orders", "sub": "via WhatsApp" },
-    "chart": { "label": "Confirmed this week", "value": "1,284", "days": ["S", "S", "M", "T", "W", "T", "F"] },
-    "search": "Search orders, customers…"
+    "toggle": { "label": "Right-to-left layout", "sub": "Arabic & English" },
+    "chart": { "label": "Orders this week", "value": "1,284", "days": ["S", "S", "M", "T", "W", "T", "F"] },
+    "search": "Search products, orders, people…"
   },
   "about": {
     "eyebrow": "About",

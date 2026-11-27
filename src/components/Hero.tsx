@@ -32,7 +32,7 @@ export function Hero() {
           search: t("search"),
         }}
       >
-        <div className="relative z-10 mx-auto flex max-w-[680px] flex-col items-center px-5 text-center">
+        <div className="relative z-10 mx-auto flex max-w-[720px] flex-col items-center px-5 text-center">
           <p className="inline-flex items-center gap-2.5 rounded-full border border-line-strong bg-bg-raised/80 px-3.5 py-1.5 text-[13.5px] text-ink-soft backdrop-blur">
             <span aria-hidden className="size-1.5 rounded-full bg-accent [animation:pulse-dot_2.4s_ease-in-out_infinite]" />
             {t("hello")}
@@ -40,11 +40,10 @@ export function Hero() {
 
           <h1
             id="hero-title"
-            className="mt-7 text-[clamp(40px,7vw,72px)] leading-[1.02] font-semibold tracking-[-0.045em] text-ink"
+            className="mt-7 text-[clamp(40px,6.6vw,70px)] leading-[1.04] font-semibold tracking-[-0.045em] text-ink"
           >
-            {t("titleA")} <br className="hidden sm:block" />
-            <span className="text-accent">{t("titleHighlight")}</span> <br className="hidden sm:block" />
-            {t("titleB")}
+            <span className="block text-ink-soft/80">{t("titleA")}</span>
+            {t("titleB1")} <span className="text-accent">{t("titleHighlight")}</span> {t("titleB2")}
           </h1>
 
           <p className="mt-6 max-w-[50ch] text-[clamp(16px,2vw,18px)] leading-relaxed text-mute">{t("lead")}</p>
