@@ -54,7 +54,7 @@ export const work: WorkProject[] = [
     key: "craftscene",
     url: "https://craftsceneapp.com/",
     domain: "craftsceneapp.com",
-    image: { en: "/work/craftscene-en.webp", ar: "/work/craftscene-en.webp" },
+    image: { en: "/work/craftscene-en.webp", ar: "/work/craftscene-ar.webp" },
     stack: ["Next.js", "React", "MUI", "Jest"],
   },
 ];
