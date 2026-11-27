@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { contact } from "@/data/site";
 import { Spotlight } from "./Spotlight";
@@ -21,11 +22,16 @@ export function Hero() {
         />
 
         <div className="container-page relative z-10 flex flex-col items-center text-center">
-          {/* Photo slot: drop /public/hossam.jpg in and swap the initials for <Image>. */}
-          <div className="flex items-center gap-3">
-            <span className="relative grid size-14 place-items-center rounded-full bg-gradient-to-br from-[#2a2c33] to-[#121317] font-mono text-sm font-semibold text-ink ring-1 ring-line-strong">
-              HY
-              <span className="absolute -inset-[3px] -z-10 rounded-full bg-gradient-to-br from-amber/70 to-transparent" />
+          <div className="flex items-center gap-3.5">
+            <span className="relative size-16 shrink-0 rounded-full p-[2px] bg-gradient-to-br from-amber via-amber/30 to-transparent">
+              <Image
+                src="/hossam.webp"
+                alt={t("name")}
+                width={128}
+                height={128}
+                priority
+                className="size-full rounded-full object-cover ring-2 ring-bg"
+              />
             </span>
             <div className="text-start leading-tight">
               <p className="text-[15px] font-semibold">{t("name")}</p>
