@@ -2,6 +2,7 @@ import { setRequestLocale } from "next-intl/server";
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Impact } from "@/components/Impact";
+import { About } from "@/components/About";
 import { WorkShowcase } from "@/components/WorkShowcase";
 import { Shopify } from "@/components/Shopify";
 import { Experience } from "@/components/Experience";
@@ -20,6 +21,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <main id="main">
         <Hero />
         <Impact />
+        <About />
         <WorkShowcase />
         <Shopify />
         <Experience />

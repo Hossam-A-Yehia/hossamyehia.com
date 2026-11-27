@@ -16,13 +16,13 @@ function BrowserFrame({
   footer?: React.ReactNode;
 }) {
   return (
-    <div className="glow-border shadow-[0_40px_120px_-40px_rgba(245,165,36,0.25)]">
+    <div className="glow-border shadow-[0_40px_120px_-40px_color-mix(in_oklab,var(--color-accent)_22%,transparent)]">
       <div className="overflow-hidden rounded-[17px] bg-bg-sunken">
         <div className="flex items-center gap-3 border-b border-line px-4 py-3" dir="ltr">
           <div aria-hidden className="flex gap-1.5">
-            <span className="size-2.5 rounded-full bg-[#ff5f57]/80" />
-            <span className="size-2.5 rounded-full bg-[#febc2e]/80" />
-            <span className="size-2.5 rounded-full bg-[#28c840]/80" />
+            <span className="size-2.5 rounded-full bg-line-strong" />
+            <span className="size-2.5 rounded-full bg-line-strong" />
+            <span className="size-2.5 rounded-full bg-line-strong" />
           </div>
           <div className="mx-auto flex min-w-0 items-center gap-2 rounded-md bg-white/[0.04] px-3 py-1 font-mono text-[12px] text-mute">
             <svg aria-hidden viewBox="0 0 12 12" className="size-3 shrink-0" fill="none">
@@ -123,7 +123,7 @@ export function WorkShowcase() {
                 {work.map((p, i) => (
                   <span
                     key={p.key}
-                    className={`h-1 rounded-full transition-all duration-500 ${i === active ? "w-6 bg-amber" : "w-2 bg-line-strong"}`}
+                    className={`h-1 rounded-full transition-all duration-500 ${i === active ? "w-6 bg-accent" : "w-2 bg-line-strong"}`}
                   />
                 ))}
               </div>
@@ -142,7 +142,7 @@ function ProjectText({ project }: { project: WorkProject }) {
 
   return (
     <>
-      <p className="font-mono text-[12.5px] text-amber-soft">{t(`projects.${k}.type`)}</p>
+      <p className="font-mono text-[12.5px] text-accent-soft">{t(`projects.${k}.type`)}</p>
       <h3 className="text-[clamp(28px,3.4vw,38px)] leading-none font-semibold tracking-[-0.035em]">
         {t(`projects.${k}.name`)}
       </h3>
@@ -150,7 +150,7 @@ function ProjectText({ project }: { project: WorkProject }) {
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[13.5px]">
         <span className="text-faint">{t("role")}</span>
-        <span className="rounded-md border border-amber/25 bg-amber/[0.07] px-2 py-0.5 font-medium text-amber-soft">
+        <span className="rounded-md border border-accent/25 bg-accent/[0.07] px-2 py-0.5 font-medium text-accent-soft">
           {t(`projects.${k}.role`)}
         </span>
       </div>
@@ -158,7 +158,7 @@ function ProjectText({ project }: { project: WorkProject }) {
       <ul className="flex flex-col gap-2 text-[14.5px] text-ink-soft">
         {points.map((pt) => (
           <li key={pt} className="flex items-start gap-2.5">
-            <svg aria-hidden viewBox="0 0 16 16" className="mt-1 size-3.5 shrink-0 text-amber" fill="none">
+            <svg aria-hidden viewBox="0 0 16 16" className="mt-1 size-3.5 shrink-0 text-accent" fill="none">
               <path d="m3.5 8.5 3 3 6-7" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
             {pt}
@@ -178,7 +178,7 @@ function ProjectText({ project }: { project: WorkProject }) {
           href={project.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 text-[13.5px] font-medium text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:decoration-amber"
+          className="inline-flex items-center gap-1 text-[13.5px] font-medium text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:decoration-accent"
         >
           {t("visit")}
           <ArrowOut />

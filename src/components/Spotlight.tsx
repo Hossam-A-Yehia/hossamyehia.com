@@ -21,7 +21,7 @@ export function Spotlight({ children, className = "" }: { children: ReactNode; c
         className="pointer-events-none absolute inset-0 z-0"
         style={{
           background:
-            "radial-gradient(560px circle at var(--mx, 50%) var(--my, 18%), color-mix(in oklab, var(--color-amber) 14%, transparent), transparent 60%)",
+            "radial-gradient(560px circle at var(--mx, 50%) var(--my, 18%), color-mix(in oklab, var(--color-accent) 14%, transparent), transparent 60%)",
         }}
       />
       {children}

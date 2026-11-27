@@ -20,7 +20,7 @@ export function CopyEmail({ email, copy, copied }: { email: string; copy: string
       <a
         href={`mailto:${email}`}
         dir="ltr"
-        className="text-[clamp(20px,3.2vw,30px)] font-semibold tracking-[-0.02em] underline decoration-line-strong decoration-2 underline-offset-[6px] transition-colors hover:decoration-amber"
+        className="text-[clamp(20px,3.2vw,30px)] font-semibold tracking-[-0.02em] underline decoration-line-strong decoration-2 underline-offset-[6px] transition-colors hover:decoration-accent"
       >
         {email}
       </a>

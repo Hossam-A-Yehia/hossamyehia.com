@@ -9,6 +9,7 @@ export function Nav() {
   const locale = useLocale();
   const other = routing.locales.find((l) => l !== locale);
   const links = [
+    { href: "#about", label: t("about") },
     { href: "#work", label: t("work") },
     { href: "#experience", label: t("experience") },
     { href: "#projects", label: t("projects") },
@@ -22,7 +23,7 @@ export function Nav() {
       </a>
       <div className="container-page flex h-[72px] items-center justify-between gap-4">
         <a href="#top" className="flex items-center gap-2.5 text-[15px] font-semibold tracking-tight">
-          <span aria-hidden className="grid size-7 place-items-center rounded-[8px] bg-gradient-to-br from-amber to-ember font-mono text-[11px] font-bold text-black">
+          <span aria-hidden className="grid size-7 place-items-center rounded-[8px] bg-accent font-mono text-[11px] font-bold text-on-accent">
             HY
           </span>
           <span className="hidden sm:inline">Hossam Yehia</span>
