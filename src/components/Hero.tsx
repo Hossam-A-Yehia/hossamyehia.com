@@ -40,10 +40,10 @@ export function Hero() {
 
           <h1
             id="hero-title"
-            className="mt-7 text-[clamp(40px,6.6vw,70px)] leading-[1.04] font-semibold tracking-[-0.045em] text-ink"
+            className="mt-7 text-[clamp(40px,6.6vw,70px)] leading-[1.04] font-semibold tracking-[-0.045em] text-ink rtl:text-[clamp(34px,5.2vw,56px)] rtl:font-bold"
           >
             <span className="block text-ink-soft/80">{t("titleA")}</span>
-            {t("titleB1")} <span className="text-accent">{t("titleHighlight")}</span> {t("titleB2")}
+            {t("titleB1")} <span className="whitespace-nowrap text-accent">{t("titleHighlight")}</span> {t("titleB2")}
           </h1>
 
           <p className="mt-6 max-w-[50ch] text-[clamp(16px,2vw,18px)] leading-relaxed text-mute">{t("lead")}</p>

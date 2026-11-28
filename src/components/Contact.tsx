@@ -6,6 +6,7 @@ import { ArrowOut, Download, Eyebrow } from "./ui";
 
 export function Contact() {
   const t = useTranslations("contact");
+  const tn = useTranslations("nav");
   const year = 2026;
 
   return (
@@ -34,7 +35,7 @@ export function Contact() {
           </div>
 
           <div className="mt-20 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6 text-[13px] text-faint">
-            <p>© {year} Hossam Yehia</p>
+            <p>© {year} {tn("name")}</p>
             <p>{t("footer")}</p>
           </div>
         </div>

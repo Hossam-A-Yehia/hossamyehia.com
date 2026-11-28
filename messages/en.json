@@ -4,6 +4,7 @@
     "description": "Frontend developer specializing in React and Next.js. 4+ years building SaaS platforms, dashboards and e-commerce products used by thousands of businesses."
   },
   "nav": {
+    "name": "Hossam Yehia",
     "about": "About",
     "work": "Work",
     "experience": "Experience",
@@ -40,8 +41,23 @@
       "new": "PENDING",
       "confirmed": "CONFIRMED"
     },
-    "toggle": { "label": "Right-to-left layout", "sub": "Arabic & English" },
-    "chart": { "label": "Orders this week", "value": "1,284", "days": ["S", "S", "M", "T", "W", "T", "F"] },
+    "toggle": {
+      "label": "Right-to-left layout",
+      "sub": "Arabic & English"
+    },
+    "chart": {
+      "label": "Orders this week",
+      "value": "1,284",
+      "days": [
+        "S",
+        "S",
+        "M",
+        "T",
+        "W",
+        "T",
+        "F"
+      ]
+    },
     "search": "Search products, orders, people…"
   },
   "about": {
@@ -52,19 +68,43 @@
       "I care about interfaces that feel fast and obvious, code that the next developer can pick up, and Arabic and English layouts that both feel native."
     ],
     "facts": [
-      { "k": "Now", "v": "Frontend Developer at Easy Orders" },
-      { "k": "Based in", "v": "Cairo, Egypt" },
-      { "k": "Studied", "v": "Information Systems, Tanta University" },
-      { "k": "Status", "v": "Open to new roles" }
+      {
+        "k": "Now",
+        "v": "Frontend Developer at Easy Orders"
+      },
+      {
+        "k": "Based in",
+        "v": "Cairo, Egypt"
+      },
+      {
+        "k": "Studied",
+        "v": "Information Systems, Tanta University"
+      },
+      {
+        "k": "Status",
+        "v": "Open to new roles"
+      }
     ]
   },
   "impact": {
     "label": "In numbers",
     "items": [
-      { "value": "8,000+", "label": "businesses use Easy Confirm, where I built the entire frontend" },
-      { "value": "6", "label": "production web products I've built and shipped features for" },
-      { "value": "4+", "label": "years building frontends with React and Next.js" },
-      { "value": "10K+", "label": "downloads of the Easy Orders seller app I rebuilt" }
+      {
+        "value": "8,000+",
+        "label": "businesses use Easy Confirm, where I built the entire frontend"
+      },
+      {
+        "value": "6",
+        "label": "production web products I've built and shipped features for"
+      },
+      {
+        "value": "4+",
+        "label": "years building frontends with React and Next.js"
+      },
+      {
+        "value": "10K+",
+        "label": "downloads of the Easy Orders seller app I rebuilt"
+      }
     ]
   },
   "work": {
@@ -79,7 +119,12 @@
         "type": "WhatsApp Business automation SaaS",
         "role": "Sole frontend developer",
         "summary": "A platform that lets online stores confirm orders, chat with customers and run campaigns on WhatsApp. I designed and built the entire frontend.",
-        "points": ["Team inbox for WhatsApp conversations", "No-code chatbot builder", "Broadcast campaigns", "Automated order confirmation flows"],
+        "points": [
+          "Team inbox for WhatsApp conversations",
+          "No-code chatbot builder",
+          "Broadcast campaigns",
+          "Automated order confirmation flows"
+        ],
         "metric": "Used by 8,000+ businesses"
       },
       "easyorders": {
@@ -87,7 +132,11 @@
         "type": "E-commerce platform",
         "role": "Frontend developer, core platform",
         "summary": "An all-in-one platform for creating an online store and managing orders, shipping and payments from one dashboard. I contribute to the core merchant platform.",
-        "points": ["Merchant dashboard features", "Shared components reused across web and mobile", "Unified API layer"],
+        "points": [
+          "Merchant dashboard features",
+          "Shared components reused across web and mobile",
+          "Unified API layer"
+        ],
         "metric": "Core platform of the company"
       },
       "daqiq": {
@@ -95,7 +144,10 @@
         "type": "Operations system for e-commerce",
         "role": "Built features",
         "summary": "An ERP that follows every order from the first click to final delivery: orders, shipping, inventory and projects in one place.",
-        "points": ["Order and shipping management screens", "Inventory views"],
+        "points": [
+          "Order and shipping management screens",
+          "Inventory views"
+        ],
         "metric": "Arabic-first, RTL interface"
       },
       "gomla": {
@@ -103,7 +155,10 @@
         "type": "B2B wholesale marketplace",
         "role": "Built features",
         "summary": "A wholesale marketplace that connects online merchants with suppliers and manufacturers, with product catalogs and wholesale pricing.",
-        "points": ["Marketplace and catalog features", "Supplier and merchant flows"],
+        "points": [
+          "Marketplace and catalog features",
+          "Supplier and merchant flows"
+        ],
         "metric": "Web and mobile"
       },
       "topmb": {
@@ -111,7 +166,10 @@
         "type": "Hiring platform for media buyers",
         "role": "Built features",
         "summary": "A platform where companies find and hire experienced media buyers, and media buyers find projects.",
-        "points": ["Job and talent listings", "Profiles and applications"],
+        "points": [
+          "Job and talent listings",
+          "Profiles and applications"
+        ],
         "metric": "Web and mobile"
       },
       "craftscene": {
@@ -119,7 +177,11 @@
         "type": "Marketplace for suppliers, designers and craftsmen",
         "role": "Frontend developer at Integrity Technologies",
         "summary": "A multi-sided platform connecting suppliers, designers and craftsmen. I built frontend features across the product.",
-        "points": ["Role-based dashboards for each user type", "Admin panels for managing the platform", "Unit tests with Jest"],
+        "points": [
+          "Role-based dashboards for each user type",
+          "Admin panels for managing the platform",
+          "Unit tests with Jest"
+        ],
         "metric": "2023 – 2024"
       }
     }
@@ -129,9 +191,18 @@
     "title": "Storefronts and apps for Shopify merchants",
     "lead": "At Revamp Consulting I worked with brands on Shopify, from the storefront customers see to custom apps that extend what a store can do.",
     "items": [
-      { "title": "Custom storefronts", "body": "Built and customized Shopify storefronts for multiple clients, turning brand designs into responsive, production-ready pages." },
-      { "title": "Shopify apps", "body": "Developed custom Shopify apps that extended store functionality to meet each client's business needs." },
-      { "title": "Performance", "body": "Improved storefront page performance and kept the shopping experience consistent across desktop and mobile." }
+      {
+        "title": "Custom storefronts",
+        "body": "Built and customized Shopify storefronts for multiple clients, turning brand designs into responsive, production-ready pages."
+      },
+      {
+        "title": "Shopify apps",
+        "body": "Developed custom Shopify apps that extended store functionality to meet each client's business needs."
+      },
+      {
+        "title": "Performance",
+        "body": "Improved storefront page performance and kept the shopping experience consistent across desktop and mobile."
+      }
     ]
   },
   "experience": {
@@ -180,10 +251,22 @@
     "lead": "Alongside the web, I build cross-platform apps with React Native and Expo and handle the full release cycle.",
     "store": "Google Play",
     "apps": {
-      "easyorders": { "name": "Easy Orders Seller", "note": "Rebuilt from scratch · 10K+ downloads · 4.5★" },
-      "easyconfirm": { "name": "Easy Confirm", "note": "WhatsApp inbox and order confirmation on the go" },
-      "gomla": { "name": "Easy Gomla", "note": "Wholesale marketplace for merchants" },
-      "topmb": { "name": "Top Media Buyers", "note": "Jobs and talent for media buyers" }
+      "easyorders": {
+        "name": "Easy Orders Seller",
+        "note": "Rebuilt from scratch · 10K+ downloads · 4.5★"
+      },
+      "easyconfirm": {
+        "name": "Easy Confirm",
+        "note": "WhatsApp inbox and order confirmation on the go"
+      },
+      "gomla": {
+        "name": "Easy Gomla",
+        "note": "Wholesale marketplace for merchants"
+      },
+      "topmb": {
+        "name": "Top Media Buyers",
+        "note": "Jobs and talent for media buyers"
+      }
     }
   },
   "projects": {
@@ -195,8 +278,16 @@
     "more": "More projects on GitHub",
     "moreBody": "Experiments, clones and tools I build to try new ideas.",
     "items": {
-      "erepain": { "name": "ErePain", "type": "Social media app", "body": "A full-featured social network with posts, comments, likes and friend requests." },
-      "carsfix": { "name": "Cars-Fix", "type": "Car repair management", "body": "A web app for managing car repair bookings, service tracking and day-to-day shop operations." }
+      "erepain": {
+        "name": "ErePain",
+        "type": "Social media app",
+        "body": "A full-featured social network with posts, comments, likes and friend requests."
+      },
+      "carsfix": {
+        "name": "Cars-Fix",
+        "type": "Car repair management",
+        "body": "A web app for managing car repair bookings, service tracking and day-to-day shop operations."
+      }
     }
   },
   "skills": {

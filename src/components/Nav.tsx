@@ -26,7 +26,7 @@ export function Nav() {
           <span aria-hidden className="grid size-7 place-items-center rounded-[8px] bg-accent font-mono text-[11px] font-bold text-on-accent">
             HY
           </span>
-          <span className="hidden sm:inline">Hossam Yehia</span>
+          <span className="hidden sm:inline">{t("name")}</span>
         </a>
 
         <nav aria-label="Primary" className="hidden rounded-full border border-line bg-bg/60 p-1 backdrop-blur-xl md:block">

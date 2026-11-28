@@ -35,7 +35,7 @@ export function Skills() {
           {groups.map((g, i) => (
             <Reveal key={g} delay={i * 0.05} className="flex flex-col gap-3 border-t border-line pt-5">
               <dt className="font-mono text-[12.5px] tracking-[0.1em] text-faint uppercase">{t(`groups.${g}`)}</dt>
-              <dd className="flex flex-wrap gap-x-4 gap-y-1.5 text-[15.5px] text-ink-soft" dir="ltr">
+              <dd className="flex flex-wrap gap-x-4 gap-y-1.5 text-[15.5px] text-ink-soft">
                 {skills[g].map((s) => (
                   <span key={s}>{s}</span>
                 ))}

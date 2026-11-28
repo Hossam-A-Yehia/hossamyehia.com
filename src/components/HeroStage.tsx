@@ -43,13 +43,13 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
     "absolute z-[5] rounded-2xl border border-line-strong bg-bg-raised shadow-[0_24px_60px_-20px_#000] transition-transform duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [transform:translate(calc(var(--px,0px)*var(--d)),calc(var(--py,0px)*var(--d)))_rotate(var(--r,0deg))]";
 
   const chat = (
-    <div className="overflow-hidden rounded-2xl" dir="ltr">
+    <div className="overflow-hidden rounded-2xl">
       <div className="flex items-center gap-2 bg-[color-mix(in_oklab,var(--color-accent)_28%,var(--color-bg-raised))] px-3 py-2.5 text-[12.5px] font-semibold text-ink">
         <span aria-hidden className="size-[22px] rounded-full bg-ink/25" />
         {labels.chat.title}
       </div>
       <div className="flex flex-col gap-2 bg-bg-raised p-3 text-[12px] leading-snug">
-        <p className="max-w-[86%] rounded-[10px] rounded-bl-[2px] bg-line-strong px-2.5 py-2 text-ink-soft">{labels.chat.message}</p>
+        <p className="max-w-[86%] rounded-[10px] rounded-es-[2px] bg-line-strong px-2.5 py-2 text-ink-soft">{labels.chat.message}</p>
         {reply === null ? (
           <div className="flex gap-1.5">
             <button
@@ -69,10 +69,10 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
           </div>
         ) : (
           <>
-            <p className="max-w-[86%] self-end rounded-[10px] rounded-br-[2px] bg-[color-mix(in_oklab,var(--color-accent)_28%,var(--color-bg-raised))] px-2.5 py-2 text-ink">
+            <p className="max-w-[86%] self-end rounded-[10px] rounded-ee-[2px] bg-[color-mix(in_oklab,var(--color-accent)_28%,var(--color-bg-raised))] px-2.5 py-2 text-ink">
               {reply === "ok" ? `✓ ${labels.chat.confirm}` : labels.chat.editReply}
             </p>
-            <p className="max-w-[86%] rounded-[10px] rounded-bl-[2px] bg-line-strong px-2.5 py-2 text-ink-soft" aria-live="polite">
+            <p className="max-w-[86%] rounded-[10px] rounded-es-[2px] bg-line-strong px-2.5 py-2 text-ink-soft" aria-live="polite">
               {reply === "ok" ? labels.chat.confirmed : labels.chat.edited}
             </p>
           </>
@@ -98,7 +98,7 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
       {children}
 
       {/* floating cards, desktop */}
-      <div className="pointer-events-none absolute inset-0 mx-auto hidden max-w-[1280px] xl:block" dir="ltr">
+      <div className="pointer-events-none absolute inset-0 mx-auto hidden max-w-[1280px] xl:block">
         <div className={`${card} pointer-events-auto start-[3%] top-[150px] w-[270px] [--d:1.2] [--r:-4deg]`}>{chat}</div>
 
         <div className={`${card} end-[4%] top-[142px] w-[250px] p-3.5 [--d:1.6] [--r:3deg]`} aria-hidden>
@@ -132,8 +132,8 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
           </span>
           <span className={`relative h-[23px] w-10 rounded-full transition-colors ${auto ? "bg-accent" : "bg-line-strong"}`}>
             <span
-              className={`absolute top-[3px] left-[3px] size-[17px] rounded-full bg-white transition-transform duration-300 ${
-                auto ? "translate-x-[17px]" : ""
+              className={`absolute top-[3px] start-[3px] size-[17px] rounded-full bg-white transition-transform duration-300 ${
+                auto ? "translate-x-[17px] rtl:-translate-x-[17px]" : ""
               }`}
             />
           </span>
@@ -163,7 +163,7 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
         </div>
 
         <div
-          className="absolute start-1/2 bottom-[56px] z-[5] flex w-[330px] -translate-x-1/2 items-center gap-2.5 rounded-xl border border-line-strong bg-bg-raised px-3.5 py-2.5 text-[13px] text-mute shadow-[0_20px_50px_-20px_#000]"
+          className="absolute start-1/2 bottom-[56px] z-[5] flex w-[330px] -translate-x-1/2 items-center rtl:translate-x-1/2 gap-2.5 rounded-xl border border-line-strong bg-bg-raised px-3.5 py-2.5 text-[13px] text-mute shadow-[0_20px_50px_-20px_#000]"
           aria-hidden
         >
           <span>⌕</span>
