@@ -86,7 +86,7 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
       ref={ref}
       onPointerMove={onMove}
       onPointerLeave={onLeave}
-      className="relative pt-[calc(env(safe-area-inset-top,0px)+132px)] pb-20 lg:h-[min(880px,100svh)] lg:min-h-[780px] lg:pt-[calc(env(safe-area-inset-top,0px)+170px)]"
+      className="relative pt-[calc(env(safe-area-inset-top,0px)+132px)] pb-20 xl:h-[min(880px,100svh)] xl:min-h-[780px] xl:pt-[calc(env(safe-area-inset-top,0px)+170px)]"
     >
       {/* backdrop: glow, grid, pointer spotlight */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
@@ -98,7 +98,7 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
       {children}
 
       {/* floating cards, desktop */}
-      <div className="pointer-events-none absolute inset-0 mx-auto hidden max-w-[1280px] lg:block" dir="ltr">
+      <div className="pointer-events-none absolute inset-0 mx-auto hidden max-w-[1280px] xl:block" dir="ltr">
         <div className={`${card} pointer-events-auto start-[3%] top-[150px] w-[270px] [--d:1.2] [--r:-4deg]`}>{chat}</div>
 
         <div className={`${card} end-[4%] top-[142px] w-[250px] p-3.5 [--d:1.6] [--r:3deg]`} aria-hidden>
@@ -173,7 +173,7 @@ export function HeroStage({ labels, children }: { labels: Labels; children: Reac
       </div>
 
       {/* mobile: just the chat card, under the text */}
-      <div className="relative z-[5] mx-auto mt-12 w-[min(300px,calc(100%-40px))] rotate-[-2deg] rounded-2xl border border-line-strong bg-bg-raised shadow-[0_24px_60px_-20px_#000] lg:hidden">
+      <div className="relative z-[5] mx-auto mt-12 w-[min(300px,calc(100%-40px))] rotate-[-2deg] rounded-2xl border border-line-strong bg-bg-raised shadow-[0_24px_60px_-20px_#000] xl:hidden">
         {chat}
       </div>
     </div>

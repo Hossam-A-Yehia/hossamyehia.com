@@ -66,7 +66,7 @@ export function Hero() {
             </a>
           </div>
 
-          <p className="mt-6 hidden font-mono text-[12px] text-faint lg:block">{t("demoNote")}</p>
+          <p className="mt-6 hidden font-mono text-[12px] text-faint xl:block">{t("demoNote")}</p>
         </div>
       </HeroStage>
     </section>
