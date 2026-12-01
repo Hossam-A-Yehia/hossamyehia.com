@@ -16,14 +16,14 @@ export function MobileApps() {
           return (
             <Reveal as="li" key={app.key} delay={i * 0.06} className="group flex flex-col gap-5 rounded-[18px] border border-line bg-bg-raised p-5 transition-colors hover:border-line-strong">
               {/* phone frame: a real screen when we have one, a neutral placeholder otherwise */}
-              <div className="flex h-[300px] items-end justify-center overflow-hidden rounded-[12px] bg-bg-sunken pt-6">
-                <div className="relative h-full w-[150px] translate-y-6 rounded-t-[26px] border-[5px] border-b-0 border-line-strong bg-bg transition-transform duration-500 group-hover:translate-y-3">
+              <div className="flex h-[360px] items-end justify-center overflow-hidden rounded-[12px] bg-bg-sunken pt-6">
+                <div className="relative h-full w-[176px] translate-y-6 rounded-t-[26px] border-[5px] border-b-0 border-line-strong bg-bg transition-transform duration-500 group-hover:translate-y-3">
                   {app.screen ? null : (
                     <span aria-hidden className="absolute top-2 left-1/2 z-10 h-[14px] w-[46px] -translate-x-1/2 rounded-full bg-line-strong" />
                   )}
                   <div className="absolute inset-0 overflow-hidden rounded-t-[21px]">
                     {app.screen ? (
-                      <Image src={app.screen} alt={name} fill sizes="150px" className="object-cover object-top" />
+                      <Image src={app.screen} alt={name} fill sizes="176px" className="object-cover object-top" />
                     ) : (
                       <div aria-hidden className="flex flex-col gap-2 px-3 pt-8">
                         <div className="h-3 w-2/3 rounded bg-line-strong" />
