@@ -59,12 +59,38 @@ export const work: WorkProject[] = [
   },
 ];
 
-export const mobileApps = [
-  { key: "easyorders", play: "https://play.google.com/store/apps/details?id=com.myeasyorders.seller", tint: "#22c55e" },
-  { key: "easyconfirm", play: "https://play.google.com/store/apps/details?id=com.easyconfirm.tenant", tint: "#10b981" },
-  { key: "gomla", play: "https://play.google.com/store/apps/details?id=com.easygomla.app", tint: "#f59e0b" },
-  { key: "topmb", play: "https://play.google.com/store/apps/details?id=com.topmediabuyers.app", tint: "#3b82f6" },
-] as const;
+// `screen`: a real phone screenshot in /public/apps (portrait, ~9:19.5). null shows a neutral placeholder.
+export const mobileApps: {
+  key: "easyorders" | "easyconfirm" | "gomla" | "topmb";
+  play: string;
+  appStore: string;
+  screen: string | null;
+}[] = [
+  {
+    key: "easyorders",
+    play: "https://play.google.com/store/apps/details?id=com.myeasyorders.seller",
+    appStore: "https://apps.apple.com/app/id6744579490",
+    screen: null,
+  },
+  {
+    key: "easyconfirm",
+    play: "https://play.google.com/store/apps/details?id=com.easyconfirm.tenant",
+    appStore: "https://apps.apple.com/app/id6785236414",
+    screen: null,
+  },
+  {
+    key: "gomla",
+    play: "https://play.google.com/store/apps/details?id=com.easygomla.app",
+    appStore: "https://apps.apple.com/app/id6827293026",
+    screen: null,
+  },
+  {
+    key: "topmb",
+    play: "https://play.google.com/store/apps/details?id=com.topmediabuyers.app",
+    appStore: "https://apps.apple.com/app/id6823154721",
+    screen: null,
+  },
+];
 
 export const sideProjects = [
   {

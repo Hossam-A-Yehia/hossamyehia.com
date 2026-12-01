@@ -196,7 +196,6 @@
     "eyebrow": "Also on mobile",
     "title": "Four apps on Google Play and the App Store",
     "lead": "Alongside the web, I build cross-platform apps with React Native and Expo and handle the full release cycle.",
-    "store": "Google Play",
     "apps": {
       "easyorders": {
         "name": "Easy Orders Seller",
@@ -214,7 +213,9 @@
         "name": "Top Media Buyers",
         "note": "Jobs and talent for media buyers"
       }
-    }
+    },
+    "play": "Google Play",
+    "appStore": "App Store"
   },
   "projects": {
     "eyebrow": "Side projects",

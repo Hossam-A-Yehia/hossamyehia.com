@@ -196,7 +196,6 @@
     "eyebrow": "وعلى الموبايل كمان",
     "title": "أربعة تطبيقات على Google Play و App Store",
     "lead": "بجانب الويب، أبني تطبيقات cross-platform باستخدام React Native و Expo وأتولّى دورة الإطلاق بالكامل.",
-    "store": "Google Play",
     "apps": {
       "easyorders": {
         "name": "Easy Orders للتجّار",
@@ -214,7 +213,9 @@
         "name": "Top Media Buyers",
         "note": "وظائف ومواهب للـ Media Buyers"
       }
-    }
+    },
+    "play": "Google Play",
+    "appStore": "App Store"
   },
   "projects": {
     "eyebrow": "مشاريع شخصية",
