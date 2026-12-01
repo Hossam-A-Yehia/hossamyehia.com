@@ -105,7 +105,7 @@ export const sideProjects = [
     stack: ["React.js", "Redux", "Firebase"],
     github: "https://github.com/Hossam-A-Yehia/Cars-fix-Front-end-React-JS",
     video: "https://res.cloudinary.com/dimy2zhcs/video/upload/v1712588854/auto_fix_yqo3br.mp4",
-    demo: "https://cars-fix-front-end-react-js.vercel.app/",
+    demo: null,
   },
 ] as const;
 
