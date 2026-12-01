@@ -70,25 +70,25 @@ export const mobileApps: {
     key: "easyorders",
     play: "https://play.google.com/store/apps/details?id=com.myeasyorders.seller",
     appStore: "https://apps.apple.com/app/id6744579490",
-    screen: null,
+    screen: "/apps/easyorders.webp",
   },
   {
     key: "easyconfirm",
     play: "https://play.google.com/store/apps/details?id=com.easyconfirm.tenant",
     appStore: "https://apps.apple.com/app/id6785236414",
-    screen: null,
+    screen: "/apps/easyconfirm.webp",
   },
   {
     key: "gomla",
     play: "https://play.google.com/store/apps/details?id=com.easygomla.app",
     appStore: "https://apps.apple.com/app/id6827293026",
-    screen: null,
+    screen: "/apps/gomla.webp",
   },
   {
     key: "topmb",
     play: "https://play.google.com/store/apps/details?id=com.topmediabuyers.app",
     appStore: "https://apps.apple.com/app/id6823154721",
-    screen: null,
+    screen: "/apps/topmb.webp",
   },
 ];
 
