@@ -1,21 +1,22 @@
 @import "tailwindcss";
 
 /*
-  As few colors as possible: neutral black, white, greys, and ONE blue.
-  No tinted backgrounds, no glows, no gradients. Never add a second hue.
-  `accent` fills buttons (white text on it); `accent-soft` is the readable blue for small text on black.
+  As few colors as possible: a dark navy ground (same family as the blue), white text,
+  blue-greys for secondary text and lines, and ONE blue accent.
+  No glows, no gradients. Never add a second hue.
+  `accent` fills buttons (white text on it); `accent-soft` is the readable blue for small text on navy.
   Every color lives here as a token; components only use the Tailwind names below.
 */
 @theme {
-  --color-bg: #0a0a0b;
-  --color-bg-raised: #111113;
-  --color-bg-sunken: #0d0d0f;
-  --color-ink: #f5f5f6;
-  --color-ink-soft: #d4d4d8;
-  --color-mute: #a1a1aa;
-  --color-faint: #6b6b73;
-  --color-line: #1f1f23;
-  --color-line-strong: #2a2a30;
+  --color-bg: #0b1020;
+  --color-bg-raised: #121933;
+  --color-bg-sunken: #0e1428;
+  --color-ink: #f1f4ff;
+  --color-ink-soft: #d3d9ee;
+  --color-mute: #9aa6c6;
+  --color-faint: #66729a;
+  --color-line: #1e2847;
+  --color-line-strong: #28345a;
   --color-accent: oklch(52% 0.22 266);
   --color-accent-soft: oklch(72% 0.15 266);
   --color-on-accent: #ffffff;
