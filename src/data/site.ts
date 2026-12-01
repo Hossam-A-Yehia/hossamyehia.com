@@ -1,7 +1,7 @@
 export const contact = {
   email: "hossamyehya477@gmail.com",
   phone: "01206001955",
-  linkedin: "https://www.linkedin.com/in/hossam-yehia-83a623243/",
+  linkedin: "https://www.linkedin.com/in/hossamyehia-dev/",
   github: "https://github.com/Hossam-A-Yehia",
   cv: "/Hossam-Yehia-CV.pdf",
 };
