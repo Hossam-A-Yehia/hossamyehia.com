@@ -29,8 +29,8 @@
     "email": "Email"
   },
   "about": {
-    "eyebrow": "About",
-    "title": "Hi, I'm Hossam.",
+    "eyebrow": "Profile",
+    "title": "About me",
     "body": [
       "I'm a frontend developer with 4+ years of experience building web applications with React, Next.js and TypeScript. I've worked across SaaS platforms, admin dashboards and e-commerce, taking features from design through to production.",
       "I focus on clean, maintainable code, thoughtful interfaces and solid performance. I work closely with designers, backend engineers and product teams, and I take ownership of the features I build from start to finish."
