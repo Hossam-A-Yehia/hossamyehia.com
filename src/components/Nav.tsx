@@ -23,10 +23,7 @@ export function Nav() {
       </a>
       <div className="container-page flex h-[72px] items-center justify-between gap-4">
         <a href="#top" className="flex items-center gap-2.5 text-[15px] font-semibold tracking-tight">
-          <span aria-hidden className="grid size-7 place-items-center rounded-[8px] bg-accent font-mono text-[11px] font-bold text-on-accent">
-            HY
-          </span>
-          <span className="hidden sm:inline">{t("name")}</span>
+          <span>{t("name")}<span aria-hidden className="text-accent-soft">.</span></span>
         </a>
 
         <nav aria-label="Primary" className="hidden rounded-full border border-line bg-bg/60 p-1 backdrop-blur-xl md:block">
@@ -62,7 +59,7 @@ export function Nav() {
           </a>
         </div>
       </div>
-      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-bg via-bg/80 to-transparent" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 border-b border-line bg-bg/85 backdrop-blur-md" />
     </header>
   );
 }

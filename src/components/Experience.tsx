@@ -18,7 +18,7 @@ export function Experience() {
             <span
               aria-hidden
               className={`absolute -start-[5px] top-2 size-[9px] rounded-full ${
-                i === 0 ? "bg-accent shadow-[0_0_14px_var(--color-accent)]" : "border border-line-strong bg-bg"
+                i === 0 ? "bg-accent" : "border border-line-strong bg-bg"
               }`}
             />
             <div className="grid gap-4 md:grid-cols-[220px_minmax(0,1fr)] md:gap-10">

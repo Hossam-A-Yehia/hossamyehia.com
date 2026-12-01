@@ -1,23 +1,24 @@
 @import "tailwindcss";
 
 /*
-  Dark Product, Emerald. Two colors only: a dark green-black ground with white text,
-  and ONE accent (emerald). Never add a second hue.
+  As few colors as possible: neutral black, white, greys, and ONE blue.
+  No tinted backgrounds, no glows, no gradients. Never add a second hue.
+  `accent` fills buttons (white text on it); `accent-soft` is the readable blue for small text on black.
   Every color lives here as a token; components only use the Tailwind names below.
 */
 @theme {
-  --color-bg: #07100d;
-  --color-bg-raised: #0d1714;
-  --color-bg-sunken: #0a1310;
-  --color-ink: #f1f5f3;
-  --color-ink-soft: #c9d3ce;
-  --color-mute: #8a9993;
-  --color-faint: #57655f;
-  --color-line: #16241f;
-  --color-line-strong: #22362e;
-  --color-accent: #34d399;
-  --color-accent-soft: #6ee7b7;
-  --color-on-accent: #03140d;
+  --color-bg: #0a0a0b;
+  --color-bg-raised: #111113;
+  --color-bg-sunken: #0d0d0f;
+  --color-ink: #f5f5f6;
+  --color-ink-soft: #d4d4d8;
+  --color-mute: #a1a1aa;
+  --color-faint: #6b6b73;
+  --color-line: #1f1f23;
+  --color-line-strong: #2a2a30;
+  --color-accent: oklch(52% 0.22 266);
+  --color-accent-soft: oklch(72% 0.15 266);
+  --color-on-accent: #ffffff;
 
   --font-sans: var(--font-geist), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -50,7 +51,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-accent);
+  outline: 2px solid var(--color-accent-soft);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -66,35 +67,22 @@ h1, h2, h3 {
   padding-inline: max(20px, env(safe-area-inset-left, 0px));
 }
 
+/* Headings: solid white (no gradient text). Name kept so existing classes stay valid. */
 @utility text-gradient {
-  background: linear-gradient(180deg, #ffffff 25%, var(--color-mute) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--color-ink);
 }
 
-@utility bg-grid {
-  background-image:
-    linear-gradient(var(--color-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
-  background-size: 64px 64px;
-}
-
+/* A 1px frame drawn by padding over a flat line color. */
 @utility glow-border {
   position: relative;
   border-radius: 18px;
   padding: 1px;
-  background: linear-gradient(180deg, var(--color-line-strong), var(--color-bg-raised));
-  transition: background 0.4s var(--ease-out-soft);
+  background: var(--color-line-strong);
+  transition: background 0.3s var(--ease-out-soft);
 }
 
 @keyframes marquee {
   to { transform: translateX(-50%); }
-}
-
-@keyframes pulse-dot {
-  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-accent) 60%, transparent); }
-  50% { box-shadow: 0 0 0 6px transparent; }
 }
 
 @media (prefers-reduced-motion: reduce) {

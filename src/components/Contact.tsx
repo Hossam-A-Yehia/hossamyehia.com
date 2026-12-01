@@ -1,7 +1,6 @@
 import { useTranslations } from "next-intl";
 import { contact } from "@/data/site";
 import { CopyEmail } from "./CopyEmail";
-import { Spotlight } from "./Spotlight";
 import { ArrowOut, Download, Eyebrow } from "./ui";
 
 export function Contact() {
@@ -11,8 +10,7 @@ export function Contact() {
 
   return (
     <footer id="contact" aria-labelledby="contact-title" className="relative mt-32 overflow-hidden border-t border-line sm:mt-40">
-      <Spotlight className="pb-[calc(env(safe-area-inset-bottom,0px)+40px)]">
-        <div aria-hidden className="bg-grid absolute inset-0 -z-0 opacity-50 [mask-image:radial-gradient(ellipse_60%_70%_at_50%_0%,#000,transparent)]" />
+      <div className="pb-[calc(env(safe-area-inset-bottom,0px)+40px)]">
         <div className="container-page relative z-10 flex flex-col gap-8 pt-24 sm:pt-32">
           <Eyebrow>{t("eyebrow")}</Eyebrow>
           <h2 id="contact-title" className="text-gradient max-w-[18ch] text-[clamp(36px,6.4vw,72px)] leading-[1] font-semibold tracking-[-0.045em]">
@@ -39,7 +37,7 @@ export function Contact() {
             <p>{t("footer")}</p>
           </div>
         </div>
-      </Spotlight>
+      </div>
     </footer>
   );
 }

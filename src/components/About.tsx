@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Reveal } from "./Reveal";
 import { Eyebrow } from "./ui";
@@ -12,26 +11,10 @@ export function About() {
 
   return (
     <section id="about" aria-labelledby="about-title" className="container-page pt-32 sm:pt-40">
-      <div className="grid items-center gap-12 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-16">
-        <Reveal className="relative mx-auto w-full max-w-[400px]">
-          <div aria-hidden className="absolute -inset-6 -z-10 rounded-[40px] bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--color-accent)_22%,transparent),transparent)] blur-xl" />
-          <div className="glow-border rounded-[28px]">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[27px] bg-bg-raised">
-              <Image
-                src="/hossam-portrait.webp"
-                alt={t("title")}
-                fill
-                sizes="(min-width: 768px) 400px, 90vw"
-                className="object-cover object-[50%_30%] saturate-[.85]"
-              />
-              <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-bg/80 to-transparent" />
-            </div>
-          </div>
-        </Reveal>
-
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-20">
         <div className="flex flex-col gap-6">
           <Eyebrow>{t("eyebrow")}</Eyebrow>
-          <h2 id="about-title" className="text-gradient text-[clamp(32px,4.6vw,52px)] leading-[1.02] font-semibold tracking-[-0.04em]">
+          <h2 id="about-title" className="text-[clamp(32px,4.6vw,52px)] leading-[1.02] font-semibold tracking-[-0.04em] text-ink">
             {t("title")}
           </h2>
           {body.map((p) => (
@@ -39,15 +22,18 @@ export function About() {
               {p}
             </p>
           ))}
-          <dl className="mt-2 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
+        </div>
+
+        <Reveal className="self-end">
+          <dl className="divide-y divide-line border-y border-line">
             {facts.map((f) => (
-              <div key={f.k} className="flex flex-col gap-1 bg-bg-raised px-5 py-4">
-                <dt className="font-mono text-[11.5px] tracking-[0.1em] text-faint uppercase">{f.k}</dt>
-                <dd className="text-[15px] text-ink-soft">{f.v}</dd>
+              <div key={f.k} className="flex items-baseline justify-between gap-6 py-4">
+                <dt className="font-mono text-[12px] tracking-[0.1em] text-faint uppercase">{f.k}</dt>
+                <dd className="text-end text-[15px] text-ink-soft">{f.v}</dd>
               </div>
             ))}
           </dl>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

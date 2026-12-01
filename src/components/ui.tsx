@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <p className="font-mono text-[12.5px] tracking-[0.14em] text-accent-soft uppercase">
-      <span aria-hidden className="me-2 text-accent">/</span>
+    <p className="font-mono text-[12.5px] tracking-[0.14em] text-mute uppercase">
+      <span aria-hidden className="me-2 text-faint">/</span>
       {children}
     </p>
   );

@@ -24,7 +24,7 @@ export function Skills() {
           {[...marquee, ...marquee].map((s, i) => (
             <span key={i} className="flex items-center gap-10 text-[clamp(22px,3vw,34px)] font-semibold tracking-[-0.03em] text-line-strong">
               {s}
-              <span className="size-1.5 rounded-full bg-accent/60" />
+              <span className="size-1.5 rounded-full bg-faint" />
             </span>
           ))}
         </div>

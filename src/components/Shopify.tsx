@@ -27,10 +27,10 @@ export function Shopify() {
               as="li"
               key={it.title}
               delay={i * 0.08}
-              className={`glow-border hover:bg-[linear-gradient(180deg,color-mix(in_oklab,var(--color-accent)_55%,transparent),var(--color-bg-raised))] ${i === 2 ? "sm:col-span-2" : ""}`}
+              className={`glow-border hover:bg-faint ${i === 2 ? "sm:col-span-2" : ""}`}
             >
               <div className="flex h-full flex-col gap-3 rounded-[17px] bg-bg-raised p-6">
-                <span className="grid size-10 place-items-center rounded-[10px] border border-line-strong bg-bg-sunken text-accent">
+                <span className="grid size-10 place-items-center rounded-[10px] border border-line-strong bg-bg-sunken text-ink-soft">
                   {icons[i]}
                 </span>
                 <h3 className="text-[18px] font-semibold tracking-tight">{it.title}</h3>
