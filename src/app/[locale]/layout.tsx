@@ -19,6 +19,15 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
+// Absolute base for share images and canonical links.
+// On Vercel this is the production domain (it switches to the custom domain once one is attached).
+const siteUrl = new URL(
+  process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3000"),
+);
+
 export async function generateMetadata({
   params,
 }: {
@@ -27,6 +36,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
+    metadataBase: siteUrl,
     title: t("title"),
     description: t("description"),
     alternates: {
