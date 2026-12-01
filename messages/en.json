@@ -54,27 +54,6 @@
       }
     ]
   },
-  "impact": {
-    "label": "In numbers",
-    "items": [
-      {
-        "value": "8,000+",
-        "label": "businesses use Easy Confirm, where I built the entire frontend"
-      },
-      {
-        "value": "6",
-        "label": "production web products I've built and shipped features for"
-      },
-      {
-        "value": "4+",
-        "label": "years building frontends with React and Next.js"
-      },
-      {
-        "value": "10K+",
-        "label": "downloads of the Easy Orders seller app I rebuilt"
-      }
-    ]
-  },
   "work": {
     "eyebrow": "Selected work",
     "title": "Products I've built, used by real businesses",
