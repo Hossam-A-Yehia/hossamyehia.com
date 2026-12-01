@@ -69,7 +69,7 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-[440px] lg:max-w-none">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] border border-line-strong bg-bg-raised">
             <Image
-              src="/hossam-photo.webp"
+              src="/hossam-hero.webp"
               alt={t("photoAlt")}
               fill
               priority
